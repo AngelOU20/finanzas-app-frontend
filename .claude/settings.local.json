@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Proyectos/React/Minimal_JavaScript_v7.6.1/vite-js/src/**)",
+      "Read(//c/Proyectos/React/Minimal_JavaScript_v7.6.1/vite-js/src/theme/**)",
+      "Bash(npm i *)",
+      "Bash(mkdir -p components/nav-section components/scrollbar components/animate components/custom-popover components/svg-color components/logo components/settings)",
+      "Bash(cp -r __TRACKED_VAR__/components/nav-section/. components/nav-section/)",
+      "Bash(cp -r __TRACKED_VAR__/components/scrollbar/. components/scrollbar/)",
+      "Bash(cp -r __TRACKED_VAR__/components/animate/. components/animate/)",
+      "Bash(cp -r __TRACKED_VAR__/components/custom-popover/. components/custom-popover/)",
+      "Bash(npm run *)"
+    ]
+  }
+}
